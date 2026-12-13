@@ -2,7 +2,7 @@
 
 ![BRAIN.RAID experimental edition cover: Professor Sniffy and the six stages of the method](assets/cover.jpg)
 
-*STINKWIND UNIVERSITY PRESS · Department of Applied Intelligence · Experimental Edition, MMXXVI*
+*STINKWIND UNIVERSITY PRESS · Department of Applied Intelligence · Experimental Edition, MMXXVI · v0.2.0*
 
 **Acquire intelligence. Distil knowledge. Equip agents.**
 
@@ -22,7 +22,7 @@ Give your AI access to this repository (or provide the Markdown files as attachm
 Read this repository and initiate BRAIN.RAID for my environment.
 ```
 
-If your AI cannot open repositories, give it [AGENTS.md](AGENTS.md) first and supply the other files when requested. No terminal, paid account, coding experience, additional agent or installation is required. Your existing environment is the starting point.
+If your AI cannot open repositories, give it [AGENTS.md](AGENTS.md) first and supply the other files when requested. Start with an ordinary chat if that is what you have; no terminal, paid account, coding experience or additional agent is required to begin. The work and verification scale with risk and available tools.
 
 The agent should ask what you already do and what you want to improve. It should discover needs before proposing tools. It should ask before conducting a costly investigation or changing your environment. You can stop at any stage.
 
@@ -61,7 +61,7 @@ The outcome might be a few reusable instructions, a reference library, a better 
 
 ## V. Validation and edition notes
 
-The methodology grew out of a completed experimental capability-development campaign in one established AI environment. The public framework does not contain that environment's knowledge or configuration. Its applicability to other environments and its long-term productivity effects have not been independently established. The framework has undergone a conversational trial, an adversarial document audit, a technical role-play and a final document regression review. These exercises informed the revisions; they do not demonstrate universal compatibility or sustained productivity. See [VALIDATION.md](VALIDATION.md).
+The methodology grew out of a completed experimental capability-development campaign in one established AI environment. The public framework does not contain that environment's knowledge or configuration. Its applicability to other environments and its long-term productivity effects have not been independently established. The framework has undergone a conversational trial, an adversarial document audit, a technical role-play and a final document regression review. The second revision incorporates a further static review, clarifying gates, consent and proportionality without adding infrastructure. These reviews do not establish behavioural improvements, universal compatibility or sustained productivity. See [VALIDATION.md](VALIDATION.md).
 
 Experimental preview. The methodology and written documentation are provided under the [MIT licence](LICENSE). The cover artwork, Professor Sniffy mascot and STINKWIND branding are excluded from that grant; rights in those materials, to the extent held by STINKWIND, are reserved. The licence does not imply endorsement or permission to present a modified edition as an official STINKWIND publication.
 

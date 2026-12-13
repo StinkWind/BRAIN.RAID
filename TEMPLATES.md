@@ -36,11 +36,20 @@ A source locator should let a reviewer find the relevant passage, record or obse
 
 ## Candidate register
 
-| Candidate / need | Evidence | Existing equivalent or simpler option | Verdict | Cost / maintenance / risk | Acceptance criterion | Approval |
-| --- | --- | --- | --- | --- | --- | --- |
-| | | | | | | |
+Repeat for each candidate as needed.
 
-Verdicts: BUILD, CREATE, UPGRADE, REFERENCE, REJECT. Record the rationale for rejection and the confidence/limitations of evidence. Do not turn rejected candidates into implementation tasks.
+```text
+Candidate and need:
+Evidence and limitations:
+Existing equivalent or simpler option:
+Verdict (BUILD / CREATE / UPGRADE / REFERENCE / REJECT):
+Rationale and expected benefit:
+Cost, maintenance and risk:
+Acceptance criterion:
+Approval:
+```
+
+Do not turn rejected candidates into implementation tasks.
 
 ## Verification record
 
@@ -60,16 +69,27 @@ Repeat only for meaningful criteria. Test unrelated-task non-activation where re
 
 ## Campaign checkpoint and handover
 
+For small campaigns, a compact record can be sufficient; expand only when needed. Do not omit a material permission, risk or unresolved verification.
+
 ```text
-Campaign / goal:
-Current stage / state (active, paused, closed):
-Last verified state / relevant artifact identities:
-Setup/deployment state and per-criterion verification (PASS / FAIL / BLOCKED / INCONCLUSIVE / not applicable):
-Approved scope, permissions, remaining budget, approval wording / action / target:
-Decisions and evidence locations:
-Completed work / unresolved issues:
-Pending approval or blocker:
-Next smallest action / stop condition:
+Goal and current stage:
+Approved scope, permissions and remaining budget:
+Decision, evidence and verification status:
+Risks, blockers and untested cases:
+Rollback (if applicable) and next action:
 ```
 
-At deployment, append the installed location or operator-confirmed manual setup, maintenance/provenance, discovery and activation evidence, prior state, operator-executable rollback method, untested cases and data accessed or copies retained. A receiving agent should check the checkpoint against current state before continuing. Do not repeat completed raids without a reason.
+For complex or interrupted work, also record active/paused/closed state, artifact identities, last verified state, actual approval wording (action and target), and per-criterion setup/deployment status (PASS / FAIL / BLOCKED / INCONCLUSIVE / not applicable).
+
+## Deployment handover
+
+```text
+Installed location or manual setup status:
+Version, provenance and maintenance:
+Discovery, activation and behaviour evidence (where applicable):
+Prior state and rollback:
+Untested cases and remaining issues:
+Data accessed and copies retained:
+```
+
+Record an operator-executable rollback. A receiving agent checks the checkpoint against current state before continuing; do not repeat completed raids without a reason.

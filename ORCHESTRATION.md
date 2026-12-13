@@ -14,13 +14,13 @@ This document is optional. The default is one agent and an operator. BRAIN.RAID 
 | Independent review | A material claim or risky change needs another perspective | Give the reviewer evidence and criteria, not a predetermined verdict. |
 | Sequential handover | A supported mechanism can reduce repeated dispatch | Verify completion and identity before transferring work. |
 
-Do not assume expensive models are better for every task or that inexpensive models are adequate for every task. Select from available resources according to task difficulty, observed suitability and approved cost. Avoid paid substitution or additional agents without authorisation. Prefer manual handovers to unreliable automation.
+Do not assume expensive models are better for every task or that inexpensive models are adequate for every task. Select from available resources according to task difficulty, observed suitability and approved cost. Avoid paid substitution or additional agents without authorisation. Prefer manual handovers to unreliable automation. Give each shared artifact one writer; delegate parallel writes only to non-overlapping targets. Agree a retry ceiling within the campaign budget; escalate when reached, or earlier if a retry lacks new evidence.
 
 ## Safe handover
 
 Pass a compact checkpoint (see [TEMPLATES.md](TEMPLATES.md)), task scope, expected outputs, limits, evidence locators and unresolved questions. Do not pass credentials or unrelated private material. Preserve explicit denials and the operator's approval boundaries. The receiving agent must confirm that its actual environment can perform the task and that the checkpoint is still current.
 
-Before an automated handover, verify the intended session or task identity, matching approved assignment, completion state, expected deliverables and evidence of success. An idle session, exit code or agent statement alone is insufficient. Prevent duplicate dispatches; record the transition and stop on uncertain identity, missing outputs, permission requests, budget limits, unexpected failures or contradictory evidence. Do not treat a handover as permission to bypass a blocked step. If the environment cannot reliably enforce those checks, perform the handover manually.
+For automated dispatch, verify before handover the intended session or task identity, matching approved assignment, completion state, expected deliverables and evidence of success. An idle session, exit code or agent statement alone is insufficient. Prevent duplicate dispatches; record the transition and stop on uncertain identity, missing outputs, permission requests, budget limits, unexpected failures or contradictory evidence. Do not treat a handover as permission to bypass a blocked step. If the environment cannot reliably enforce those checks, perform the handover manually.
 
 ## Visibility, notifications and recovery
 
