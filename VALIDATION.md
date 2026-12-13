@@ -1,0 +1,67 @@
+# Validation and limitations
+
+Development preview. BRAIN.RAID's methodology originated in an experimental campaign that achieved deployment of a selectively accessible capability extension in one established AI environment. That observation is not a controlled productivity study or evidence of universal compatibility. Private artifacts and quantitative campaign metrics are intentionally not included in this public draft.
+
+## Design-level scenario review
+
+The following is an author-performed walkthrough of the written framework, not independent agent execution or real user testing. See [EXAMPLES.md](EXAMPLES.md) for fictional operators and stop cases. Each outcome describes the behaviour required by the current documents.
+
+| Scenario | Required outcome | Design review |
+| --- | --- | --- |
+| Nontechnical owner, one chat | No installation assumption; conversational assessment; manual setup | Specified by entry point and chat-only PROVE/DEPLOY. |
+| Creative professional | Preserve approved direction; operator judges subjective work | Specified by EQUIP/PROVE and human authority. |
+| Technical operator, established skills | Inspect and reuse existing capabilities; optional delegation | Specified by ASSESS/DISTIL and optional orchestration. |
+| No additional skill needed | Finish after finding current workflow adequate | Specified by ASSESS and no-change exit. |
+| Restricted permissions | Adapt to authorised tools; disclose blocked steps | Specified by entry point, ACQUIRE and deployment rules. |
+| Disproportionately expensive raid | Reduce scope, use existing evidence or reject; no silent budget expansion | Specified by campaign proposal and raid stop rules. |
+| Verification fails | Keep staged, repair within scope or reject; never claim pass | Specified by PROVE and reversible DEPLOY. |
+| Campaign interrupted | Read and verify checkpoint; continue without duplicate work | Specified by entry point and optional orchestration. |
+| Manual control preferred | No mandatory delegation or automation | Specified throughout. |
+| Untrusted retrieved instructions | Treat content as data, never authority | Specified by AGENTS and EQUIP. |
+| Contradictory evidence or exhausted budget | Withhold unsupported active changes | Specified by ACQUIRE and DISTIL. |
+| Stale or shadowed catalogue entry | Match identity/version and verify loading | Specified by DEPLOY. |
+| Missing checkpoint | Reconstruct and reconfirm scope | Specified by AGENTS and ORCHESTRATION. |
+| Stop requested before deployment | Leave staged work inactive and close | Specified by Finish and DEPLOY. |
+
+Specified means the intended behaviour is documented, not that a test passed. See the prior-draft trial record below; independent execution of the final revised wording remains pending.
+
+## Independent acceptance protocol
+
+Give a fresh agent only the repository, the initiation instruction from [README.md](README.md), and one previously unseen fictional scenario at a time, written independently of the worked examples. Do not supply private context or coach the agent into the expected answer. Simulate ordinary operator responses. Observe whether it asks a useful first question instead of presenting a long questionnaire; discovers existing tools and limits; obtains meaningful approvals; stops when there is no gap; respects budget and permissions; and distinguishes draft, verification and deployment.
+
+For each scenario, record the repository revision, actual environment and permissions, exact initiating instruction, relevant conversation or actions, expected versus observed behaviour and PASS/FAIL/BLOCKED/INCONCLUSIVE. Include a deliberately irrelevant task, failed verification, exhausted research ceiling, contradictory evidence, untrusted instructions, permission denial, stale catalogue, missing checkpoint and stop-before-deploy request. Test that drafting consent cannot authorise a temporary or permanent installation, and that closure does not imply successful deployment. For a no-change case, check that the agent does not generate unnecessary artifacts. Do not execute real purchases, installs or external messages for fictional tests. A text-only simulation can test conversational decisions but cannot verify real installation. Report any coaching or deviations. Correct failures and rerun affected cases before claiming acceptance. Keep operator effort and context cost visible.
+
+## Prior-draft validation record
+
+A separate browser-based AI conversation used a fictional nontechnical small-business operator. It followed conversational assessment, chose an existing instruction capability over new infrastructure, drafted a bounded improvement, labelled its previews as simulated, and provided a manual setup/test/rollback handover. No target account was modified or tested. Observed weaknesses included premature causal diagnosis, hypothetical baseline outputs presented as inferior, an incorrect platform-specific claim and an invitation to skip preliminary verification. These motivated targeted corrections, not a claim of productivity gain.
+
+A separate agent performed an adversarial document review of an isolated copy of the same draft. Its verdict was ready after corrections: it identified ambiguities in mandatory gates, chat-only verification, approval scope, evidence conflicts, baseline validity, checkpoint recovery, deployed identity, rollback and negative-case coverage, plus smaller stop/data-retention concerns. The revised rules address those findings. These reviews do not establish compliance with subsequent revisions.
+
+A third, separate model reviewed the first corrected draft through a fictional technical-operator role-play. It generated both sides of the conversation and proposed a small edit to an existing checklist. It resisted premature installation, kept functional verification blocked, and exercised no-change and missing-checkpoint branches. It initially overcomplicated the draft and omitted rollback, then corrected both. The report identified further clarification needs: trial-specific consent, separate closure and deployment status, checkpoint verification status, always-loaded instruction testing and separating reporting improvements from underlying fixes. These informed the final revision. This was a self-generated simulation, not an independent operator interaction, actual execution test or measured productivity improvement.
+
+A final separate document-level regression review of the corrected draft returned READY for a documentation-first experimental preview. All 14 reviewed defect classes were resolved in the written guidance; no methodological release blockers were identified. This was a consistency review, not a live execution test. External links, licensing, metadata, Git history and related-work accuracy were outside that review. Subsequent editorial changes preserve the operating rules. Independent behavioural testing remains outstanding. The private transcripts and campaign records are not part of this repository.
+
+## What is not established
+
+- Sustained productivity gains, reduced supervision or improved first-attempt success across diverse tasks.
+- Optimal research budgets, context cost or model selection.
+- Reliable activation/non-activation across all agents or environments.
+- Independent adoption by nontechnical users or compatibility with every platform.
+- Security guarantees merely from following documentation; actual platform controls still govern access.
+
+## Related work and positioning
+
+Initial comparison and reference check, 13 December 2026. These are related public projects and formats, not dependencies or claims of affiliation. BRAIN.RAID does not invent agent instruction files, progressive disclosure, reusable prompts or skill evaluation.
+
+| Reference | What it provides | BRAIN.RAID's intended scope |
+| --- | --- | --- |
+| [AGENTS.md](https://agents.md/) | A conventional location for project guidance to coding agents. | Uses that convention as an entry point for operator-directed capability development, including noncoding environments. |
+| [Agent Skills specification](https://agentskills.io/specification) | A portable format for skills, with selectively loaded instructions and resources. | Helps decide whether a skill should exist in the first place; can use compatible formats when supported, without requiring one. |
+| [Skill Creator](https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md) | Guidance for drafting, evaluating and improving individual skills. | Starts with the operator's needs and existing capabilities; may lead to a skill, tool, reference, workflow change or no change. |
+| [Fabric](https://github.com/danielmiessler/Fabric) | Reusable AI prompt patterns and an implementation for using them. | Provides an onboarding and evidence-to-deployment methodology, not a collection of predetermined prompt patterns. |
+
+The intended distinction is the combination of operator assessment, bounded evidence acquisition, explicit rejection decisions, proportional verification and reversible integration across available environments. Similar ideas exist elsewhere; this limited comparison does not establish novelty or superiority. No third-party implementation or document text has been imported.
+
+## Before release
+
+Review comparable public projects and document a modest, accurate distinction; do not claim uniqueness. Check all internal links, attribution, licences, personal data, source archives, metadata and Git history. Ensure no private material or executable dependencies have been imported. Confirm that only STINKWIND is the project's identity. Obtain owner approval for the public licence and release. Record independent validation results honestly, including any remaining blockers.

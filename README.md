@@ -1,0 +1,70 @@
+# BRAIN.RAID
+
+![BRAIN.RAID experimental edition cover: Professor Sniffy and the six stages of the method](assets/cover.jpg)
+
+*STINKWIND UNIVERSITY PRESS · Department of Applied Intelligence · Experimental Edition, MMXXVI*
+
+**Acquire intelligence. Distil knowledge. Equip agents.**
+
+> Don't give agents a brain. Give them a methodology for building one.
+
+## Preface
+
+Artificial intelligence is readily available. Intelligence in its application appears to be considerably less common.
+
+Developed by **STINKWIND**, BRAIN.RAID is an experimental, operator-directed methodology for turning a general-purpose AI environment into a more useful, specialised working environment. It supplies the process, not a predetermined library of skills or intelligence.
+
+## I. Initiation
+
+Give your AI access to this repository (or provide the Markdown files as attachments), then say:
+
+```text
+Read this repository and initiate BRAIN.RAID for my environment.
+```
+
+If your AI cannot open repositories, give it [AGENTS.md](AGENTS.md) first and supply the other files when requested. No terminal, paid account, coding experience, additional agent or installation is required. Your existing environment is the starting point.
+
+The agent should ask what you already do and what you want to improve. It should discover needs before proposing tools. It should ask before conducting a costly investigation or changing your environment. You can stop at any stage.
+
+## II. Methodological outline
+
+```text
+ ASSESS -> ACQUIRE -> DISTIL -> EQUIP -> PROVE -> DEPLOY
+    |         |         |        |        |        |
+    +---------+---------+--------+--------+--------+
+         stop, revise or reject when justified
+```
+
+| Stage | Purpose |
+| --- | --- |
+| ASSESS | Understand the operator, existing capabilities and gaps. |
+| ACQUIRE | Gather evidence through bounded intelligence raids. |
+| DISTIL | Decide what deserves to exist. |
+| EQUIP | Prepare the smallest useful improvements. |
+| PROVE | Check actual behaviour, usefulness and safety. |
+| DEPLOY | Integrate verified improvements with a reversible handover. |
+
+The stages are decision points, not a mandatory production line. Combine unnecessary paperwork, not approval or verification gates. A campaign that builds nothing can be successful.
+
+## III. What the operator keeps
+
+The outcome might be a few reusable instructions, a reference library, a better workflow, a new skill, a small tool, or simply a decision to keep what already works. The resulting capabilities should be usable without BRAIN.RAID. No compulsory daemon. No compulsory dashboard. No compulsory empire.
+
+## IV. Contents
+
+- [AGENTS.md](AGENTS.md): entry point for the onboarding agent.
+- [METHODOLOGY.md](METHODOLOGY.md): stage-specific guidance.
+- [TEMPLATES.md](TEMPLATES.md): optional compact working records.
+- [ORCHESTRATION.md](ORCHESTRATION.md): optional delegation and recovery patterns.
+- [EXAMPLES.md](EXAMPLES.md): fictional walkthroughs.
+- [VALIDATION.md](VALIDATION.md): evidence, limitations and acceptance checks.
+
+## V. Validation and edition notes
+
+The methodology grew out of a completed experimental capability-development campaign in one established AI environment. The public framework does not contain that environment's knowledge or configuration. Its applicability to other environments and its long-term productivity effects have not been independently established. The framework has undergone a conversational trial, an adversarial document audit, a technical role-play and a final document regression review. These exercises informed the revisions; they do not demonstrate universal compatibility or sustained productivity. See [VALIDATION.md](VALIDATION.md).
+
+Experimental preview. The methodology and written documentation are provided under the [MIT licence](LICENSE). The cover artwork, Professor Sniffy mascot and STINKWIND branding are excluded from that grant; rights in those materials, to the extent held by STINKWIND, are reserved. The licence does not imply endorsement or permission to present a modified edition as an official STINKWIND publication.
+
+*Professor Sniffy’s closing remark:* The objective is to make the operator more capable. If you have instead made yourself indispensable, you have failed the assignment.
+
+**Automate the friction, not the faculties.**
