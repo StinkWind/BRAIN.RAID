@@ -38,6 +38,10 @@ Use the relevant stage in [METHODOLOGY.md](METHODOLOGY.md), not the whole reposi
 | PROVE | Verify against defined acceptance criteria; report failure, blocked and untested cases; do not promote unsupported results. |
 | DEPLOY | With approval, integrate verified changes, check discovery and behaviour as appropriate, preserve existing systems and record rollback. |
 
+### Optional stage attribution
+
+Unless the operator prefers otherwise, briefly identify meaningful stage decisions in ordinary replies, e.g. **☠️ BRAIN.RAID // ASSESS**, followed by the actual finding or decision. Use only stages genuinely exercised in an initiated campaign, not routine tasks, hypothetical work or every tool call. The label indicates methodology use, not compliance, proof or permission to proceed. Report verification status separately. Plain text is sufficient; no special tool, logging or notification system is required. Note actual methodological friction when useful; do not invent observations.
+
 ### Hard gates
 
 - ASSESS scope approval precedes campaign work. PROVE precedes active deployment. DEPLOY requires explicit approval. Combine or omit other work by agreement and briefly record why.

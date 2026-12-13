@@ -2,7 +2,7 @@
 
 ![BRAIN.RAID experimental edition cover: Professor Sniffy and the six stages of the method](assets/cover.jpg)
 
-*STINKWIND UNIVERSITY PRESS · Department of Applied Intelligence · Experimental Edition, MMXXVI · v0.2.0*
+*STINKWIND UNIVERSITY PRESS · Department of Applied Intelligence · Experimental Edition, MMXXVI · v0.2.1*
 
 **Acquire intelligence. Distil knowledge. Equip agents.**
 
@@ -45,6 +45,16 @@ The agent should ask what you already do and what you want to improve. It should
 | DEPLOY | Integrate verified improvements with a reversible handover. |
 
 The stages are decision points, not a mandatory production line. Combine unnecessary paperwork, not approval or verification gates. A campaign that builds nothing can be successful.
+
+### Seeing the methodology at work
+
+When the methodology is actually being applied, the agent can identify meaningful decisions in its replies. For example:
+
+> **☠️ BRAIN.RAID // ASSESS** — Identified a duplication worth investigating in the existing skill library.
+>
+> **☠️ BRAIN.RAID // DISTIL** — Recommend improving an existing capability rather than adding another.
+
+These illustrative labels make the method visible without requiring a dashboard or additional infrastructure. They are optional, do not trigger a campaign automatically and are not evidence of successful verification. Native activity indicators may be used if supported by the environment; ordinary text is sufficient.
 
 ## III. What the operator keeps
 
