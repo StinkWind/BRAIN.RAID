@@ -68,3 +68,13 @@ Experimental preview. The methodology and written documentation are provided und
 *Professor Sniffy’s closing remark:* The objective is to make the operator more capable. If you have instead made yourself indispensable, you have failed the assignment.
 
 **Automate the friction, not the faculties.**
+
+## VI. External review acknowledgement
+
+Revision II (v0.2.0) was informed by an independent technical assessment conducted on 13 December 2026 by an external Google Gemini agent (reported model: Gemini 4 Neon, High reasoning). The reviewer was separate from the original development process and was invited to challenge the methodology, not merely endorse it.
+
+The assessment examined all seven Markdown documents, identifying potential weaknesses in instruction density, proportionality, consent handling, delegation and record-keeping. STINKWIND evaluated its recommendations individually, adopting or adapting those that served the founding principles and deferring those requiring behavioural evidence.
+
+The review was a static document assessment, not live behavioural testing or a guarantee of impartiality. See [VALIDATION.md](VALIDATION.md) for scope and limitations.
+
+*Good scholarship invites criticism. Better scholarship knows what to do with it.*
