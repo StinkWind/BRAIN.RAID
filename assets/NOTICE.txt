@@ -1,5 +1,5 @@
-BRAIN.RAID — cover artwork
+BRAIN.RAID — cover and plate artwork
 
-The MIT licence in the repository root applies to the written methodology and documentation, not to assets/cover.jpg, the Professor Sniffy mascot or STINKWIND branding. Rights in these materials, to the extent held by STINKWIND, are reserved. No additional licence to the artwork or branding is granted by this repository.
+The MIT licence in the repository root applies to the written methodology, documentation and optional helper code, not to assets/cover.jpg, assets/correspondence-cover.jpg, assets/defence-of-knowledge.jpg, the Professor Sniffy mascot or STINKWIND branding. Rights in these materials, to the extent held by STINKWIND, are reserved. No additional licence to the artwork or branding is granted by this repository.
 
-The cover is AI-generated artwork developed under STINKWIND art direction. Embedded provenance metadata has been omitted from the public image for privacy; the artwork pixels are unchanged.
+The cover is AI-generated artwork developed under STINKWIND art direction. The Defence of Knowledge is contributed artwork by STINKWIND. Embedded provenance metadata has been omitted from public artwork for privacy; the artwork pixels are unchanged.

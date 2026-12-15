@@ -35,3 +35,15 @@ An operator asks for more tools because their current AI setup feels too basic. 
 ## E. Verification fails — stop before deployment
 
 An operator approves a staged instruction for extracting information from notes. A representative test exposes invented details. Record FAIL against the agreed criterion; do not promote the draft. The operator declines another revision. Leave the draft clearly inactive, identify its location, report the failed test and close without claiming an improvement.
+
+## F. Optional CORRESPONDENCE — a delegated research campaign
+
+The operator approves a bounded research assignment and delegated supervision using an existing supported status mechanism. A worker is waiting on remote inference; the supervisor leaves it alone rather than treating low CPU activity as failure. When it later requests a routine clarification, the supervisor checks the approved brief and answers within scope. A request for paid access is escalated to the operator. The research contradicts the owner's initial hypothesis; the supervisor preserves the evidence rather than steering the conclusion. A completion message triggers review of the actual report and sources, not automatic acceptance. After verified completion and recoverability, the authorised supervisor retires the worker and stops monitoring. If access is denied, it records the limitation and leaves the session recoverable.
+
+Possible outcome: reduced administrative waiting, if actual testing establishes it. Neither autonomous supervision nor improved research quality is established by this fictional walkthrough.
+
+## G. Standalone CORRESPONDENCE — existing delegated workflow
+
+The operator already has a delegated assignment and does not want a BRAIN.RAID campaign. The assistant loads only the standalone supervisor instructions, checks what the host actually supports and agrees manual or assisted supervision. It asks whether the operator prefers existing notifications, optional desktop/email alerts or manual retrieval, and guides only the chosen route. It leaves an active worker alone, checks the exact assignment at completion, distinguishes a receipt from an accepted result, and reports the findings. A blocked notification is reported as blocked, not delivered. No new methodology, scheduler, email account or deployment is implied.
+
+Illustrative scenario, not a live validation result.

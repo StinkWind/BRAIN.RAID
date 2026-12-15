@@ -81,6 +81,8 @@ Rollback (if applicable) and next action:
 
 For complex or interrupted work, also record active/paused/closed state, artifact identities, last verified state, actual approval wording (action and target), and per-criterion setup/deployment status (PASS / FAIL / BLOCKED / INCONCLUSIVE / not applicable).
 
+When CORRESPONDENCE is enabled, include only the additional details needed for oversight: supervision mode, assigned worker/session, authorised routine decisions, resource/retry ceiling, expected deliverables and completion criteria, last observed state, actual check cadence, escalation conditions and retirement/cleanup status. Use the existing checkpoint rather than a separate mandatory log.
+
 ## Deployment handover
 
 ```text

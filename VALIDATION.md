@@ -1,6 +1,6 @@
 # Validation and limitations
 
-Development preview. BRAIN.RAID's methodology originated in an experimental campaign that achieved deployment of a selectively accessible capability extension in one established AI environment. That observation is not a controlled productivity study or evidence of universal compatibility. Private artifacts and quantitative campaign metrics are intentionally not included in this public draft.
+Development preview. BRAIN.RAID's methodology originated in an experimental campaign that achieved deployment of a selectively accessible capability extension in one established AI environment. That observation is not a controlled productivity study or evidence of universal compatibility. Private artifacts and quantitative campaign metrics are intentionally not included in this experimental edition.
 
 ## Design-level scenario review
 
@@ -74,3 +74,29 @@ The v0.2.0 revision is a documentation-level refinement, not a demonstrated impr
 13 December 2026. During an explicitly initiated, assessment-only review of an existing skill library, an agent running with local stage-attribution instructions displayed a skull-and-crossbones BRAIN.RAID / ASSESS label in its ordinary reply and reported potential duplication. The operator supplied a screenshot showing the label and part of the assessment. This confirms one observed instance of visible reply attribution, not an independently verified duplication finding, full campaign adherence, or a controlled comparison of releases. The trial preceded publication of v0.2.1 and used a local instruction extension. Native tool-activity rendering was not established.
 
 This field observation motivates the optional stage-attribution guidance in [AGENTS.md](AGENTS.md). Check future trials for meaningful labels on genuine stage decisions, no attribution on unrelated tasks, and accurate reporting of failed or untested verification. Do not treat a label as proof that a gate passed. Report observed friction where useful, without requiring new logs or tooling. No platform-specific implementation or private screenshot is included.
+
+### v0.3.0 — CORRESPONDENCE
+
+Optional supervision protocol plus optional local helper code. Manual use remains the default. The independent technical review examined 17 snapshot files and reproduced 33 passing tests, returning REVISE on release evidence, privacy and sender limitations. Corrections added stricter input/receipt validation and separate receipt paths. No universal automation or security claims follow.
+
+| Check | Observed status |
+| --- | --- |
+| Corrected local regression suite | PASS — 41 deterministic tests |
+| Additional corrective checks | PASS — nine offline checks, including concurrent deterministic workers |
+| Live OpenCode CLI handover | PASS — two cooperative single-worker trials, commissioning-supervisor evidence; corrected collector used in the second |
+| Standalone helper subset | PASS — 41 tests and bounded correction fixture without parent methodology; manual review and notification dry run |
+| Local notification transport | PASS — mocked transports and disposable loopback TLS SMTP check; not real provider delivery |
+| Live integrated provider SMTP receipt | BLOCKED — requires owner-authorised test |
+| Actual worker/sender isolation | BLOCKED — distinct identity and boundary verification outstanding; unattended email disabled |
+| Independent review of corrected live evidence | INCONCLUSIVE — commissioning-supervisor cross-check, not a new independent examination |
+| Standalone manual onboarding with fictional evidence | PASS with qualifications — four actual model turns with fictional operator evidence; no parent methodology supplied |
+| Live standalone native monitoring/intervention and retirement | Not demonstrated |
+| Automatic reviewer wake or exact-origin conversation return | Not demonstrated; do not advertise as supported |
+
+Preserve the difference between actual worker completion, examination, deployment approval and notification delivery. Receipts are not proof of authenticity or immutable snapshots. Prior private source material, session records, account details and logs are excluded. The [sanitised C03 summary](correspondence/C03-EVIDENCE-SUMMARY.md) is a supervisor account of historical evidence, not independently reproducible live-session proof.
+
+### Remaining acceptance gates
+
+A fresh standalone agent interaction used four scripted operator turns, with only the standalone instruction and notification documents supplied. The agent defaulted to manual supervision, obtained consent, ignored a decoy, rejected an incorrect deliverable, refused permission bypass, respected a one-correction limit and stopped without claiming unsupported cleanup. It correctly offered optional guided email setup, although early wording conflated email with disabled unattended sending. Its final acceptance was limited to supplied content; exact report formatting and original artifact identity were not verified. Brief guidance was clarified afterward; the revised wording has not yet been behaviourally retested. This was an actual model conversation with fictional worker evidence, not live unattended supervision. Prior email receipt is operator-confirmed; no further delivery test was performed.
+
+For any claim of live automated operation, test the final entry point in the target environment. Cover discovery, manual default, notification choice and guided setup, scope consent, identity/decoy checks, healthy wait, routine versus owner-only decisions, permission denial, failed verification, duplicate/recovery, assessed handover, stop and retirement. Mark unsupported host capabilities explicitly; simulations do not prove live operation. Compare operator effort against a real baseline only if available. Verify local links, privacy, artwork and PDF metadata and final payload. No publication without explicit owner approval. Unattended sender operation is excluded from initial release use; real provider delivery is unverified until an authorised test.

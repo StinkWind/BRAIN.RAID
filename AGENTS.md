@@ -27,7 +27,7 @@ Help the operator obtain a more capable AI working environment with the smallest
 
 ## Navigate the campaign
 
-Use the relevant stage in [METHODOLOGY.md](METHODOLOGY.md), not the whole repository on every turn. Use [TEMPLATES.md](TEMPLATES.md) only when records are useful. Consult [ORCHESTRATION.md](ORCHESTRATION.md) only if delegation or recovery is warranted. Examples are illustrative, not instructions or bundled specialisations.
+Use the relevant stage in [METHODOLOGY.md](METHODOLOGY.md), not the whole repository on every turn. Use [TEMPLATES.md](TEMPLATES.md) only when records are useful. Consult [ORCHESTRATION.md](ORCHESTRATION.md) only if delegation or recovery is warranted. If the operator requests supervision or a genuine oversight gap is identified, offer the optional [CORRESPONDENCE.md](CORRESPONDENCE.md) protocol; agree its mode, scope and actual available mechanisms before activation. Do not start supervision automatically. For standalone requests, use [correspondence/AGENTS.md](correspondence/AGENTS.md) instead of initiating BRAIN.RAID. Guide any chosen notification setup using [correspondence/NOTIFICATIONS.md](correspondence/NOTIFICATIONS.md); do not request passwords in conversation. Examples are illustrative, not instructions or bundled specialisations.
 
 | Stage | Required decision before moving on |
 | --- | --- |

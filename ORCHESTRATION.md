@@ -1,6 +1,6 @@
 # Optional orchestration
 
-This document is optional. The default is one agent and an operator. BRAIN.RAID has no orchestration engine, and no automation capability is assumed. Use only mechanisms actually available and authorised in the current environment.
+This document is optional. The default is one agent and an operator. BRAIN.RAID has no orchestration engine, and no automation capability is assumed. Use only mechanisms actually available and authorised in the current environment. For optional ongoing supervision, use [CORRESPONDENCE.md](CORRESPONDENCE.md); agree its mode and verify the environment before claiming automation. The patterns and handover gates below apply in every mode.
 
 *Lecturer’s marginal note: A committee is not evidence of progress.*
 
