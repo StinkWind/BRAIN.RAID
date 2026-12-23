@@ -1,0 +1,83 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="BRAIN.RAID — operator-directed methodology for building a more useful AI environment."><title>Correspondence | BRAIN.RAID</title><link rel="stylesheet" href="pages.css"></head><body><a class="skip" href="#main">Skip to content</a><header><div class="masthead"><a class="brand" href="index.html">STINKWIND UNIVERSITY PRESS</a><nav aria-label="Primary"><a href="index.html#method">Methodology</a><a href="CORRESPONDENCE.html">Correspondence</a><a href="index.html#library">Manual</a><a href="https://github.com/StinkWind/BRAIN.RAID">GitHub ↗</a></nav></div></header><main id="main" class="wrap reader"><aside class="side"><details class="manual-nav" open><summary class="kicker">Manual contents</summary><a href="README.html">Introduction</a><a href="AGENTS.html">Agent entry point</a><a href="METHODOLOGY.html">The six stages</a><a href="CORRESPONDENCE.html" aria-current="page">Correspondence</a><a href="ORCHESTRATION.html">Orchestration</a><a href="TEMPLATES.html">Working templates</a><a href="EXAMPLES.html">Worked examples</a><a href="VALIDATION.html">Validation &amp; limits</a><a href="correspondence/README.html">Correspondence toolkit</a><a href="correspondence/AGENTS.html">Standalone entry point</a><a href="correspondence/NOTIFICATIONS.html">Notifications</a><a href="correspondence/ASSESSMENT-NOTIFICATIONS.html">Assessment notifications</a><a href="correspondence/C03-EVIDENCE-SUMMARY.html">Evidence summary</a></details></aside><script>if(matchMedia("(max-width:760px)").matches)document.querySelector(".manual-nav").open=false;</script><article class="article"><div class="kicker">BRAIN.RAID / Correspondence</div><h1 id="correspondence--optional-campaign-supervision">CORRESPONDENCE — optional campaign supervision</h1><p><a href="https://github.com/StinkWind/BRAIN.RAID/blob/main/CORRESPONDENCE.md">Original Markdown ↗</a></p><nav class="toc" aria-label="Contents"><strong>On this page</strong><ul><li><a href="#1-authority-and-activation">1. Authority and activation</a></li><li><a href="#2-observe-before-intervening">2. Observe before intervening</a></li><li><a href="#3-routine-intervention-and-recovery">3. Routine intervention and recovery</a></li><li><a href="#4-verify-hand-over-retire">4. Verify, hand over, retire</a></li><li><a href="#5-notification-and-optional-implementation">5. Notification and optional implementation</a></li><li><a href="#6-acceptance-before-unattended-use">6. Acceptance before unattended use</a></li></ul></nav>
+<p><em>STINKWIND UNIVERSITY PRESS · Department of Applied Intelligence · Experimental Edition · v0.3.0</em></p>
+<p><em>Lecturer’s marginal note: An unattended examination is not necessarily a failed examination.</em></p>
+<p>CORRESPONDENCE is BRAIN.RAID’s optional supervisory protocol, also designed for standalone adoption. It makes progress, recovery, handovers and verification less dependent on the operator's constant attention. It is part of the methodology, not an installed service or a seventh stage. No automation is assumed. The six stages, approval gates and authority boundaries in <a href="AGENTS.html">AGENTS.md</a> and <a href="METHODOLOGY.html">METHODOLOGY.md</a> still apply.</p>
+<p><strong>Standalone adoption:</strong> use <a href="correspondence/AGENTS.html">the independent entry point</a> with your existing workflow. Agree equivalent assignment, scope, permissions, evidence, review and handover checkpoints without initiating a BRAIN.RAID campaign. The protocol is independent of the parent methodology by design; the supported standalone fixture subset passed, while full live behavioural validation remains pending.</p>
+<h2 id="1-authority-and-activation">1. Authority and activation</h2>
+<p>The operator chooses whether and when to use CORRESPONDENCE, and may stop it at any time. Agree the smallest useful supervision arrangement at ASSESS, or at an approved checkpoint in an existing campaign. Establish the assignment, intended worker/session identity, authorised tools and routine decisions, exclusions, resource/retry ceiling, expected deliverables, evidence of completion, available monitoring frequency and escalation conditions. Record the agreement in the existing checkpoint, not a new mandatory form.</p>
+<markdown-accessiblity-table><div class="table-scroll"><table role="table">
+<thead>
+<tr>
+<th>Mode</th>
+<th>What the supervisor may do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Manual (default)</td>
+<td>No ongoing supervisor is required; the operator directs each handover.</td>
+</tr>
+<tr>
+<td>Assisted</td>
+<td>Observe and review, flag problems, propose corrections; the operator decides whether to intervene.</td>
+</tr>
+<tr>
+<td>Delegated supervision</td>
+<td>Observe, make routine in-scope corrections, answer bounded procedural questions and coordinate authorised handovers without repeated approval. Escalate decisions outside the agreement.</td>
+</tr>
+</tbody>
+</table></div></markdown-accessiblity-table>
+<p>Discover and verify the actual environment's read, status, scheduling, notification, handover and recovery capabilities. Prefer native status/event mechanisms and supported scheduling, then proportionate manual checks. Explain the real cadence and limitations. No new agent, paid service, persistent infrastructure or broader permissions merely because CORRESPONDENCE was requested. A single chat can use the protocol at operator-requested checkpoints without claiming background monitoring. Enable unattended supervision only after its mechanism and scope are authorised and confirmed.</p>
+<p><strong>Authority is not truth.</strong> The operator governs actions, resources, access and consequential decisions, not which factual conclusions must be reached. A worker may challenge a brief, the supervisor may challenge the worker, and both may challenge the operator's assumptions with evidence. Preserve meaningful disagreement; do not compel agreement or suppress contradictory findings. Agents do not gain independent permissions by questioning authority. The supervisor supports independent inquiry, not intellectual obedience.</p>
+<h2 id="2-observe-before-intervening">2. Observe before intervening</h2>
+<p>Start with the least intrusive available evidence of activity: a supported task/session status, process observation or durable checkpoint. Use the assigned identity; do not inspect unrelated work. If the worker is demonstrably progressing, leave it alone. Do not continuously poll, duplicate work, inject messages or consume additional inference solely to prove that a healthy worker is busy.</p>
+<p>A running process is not proof of progress; low CPU usage, silence or an unchanged file is not proof of a stall. Remote inference, tool calls and authorised long-running tasks can legitimately wait. Combine available status, timestamps, relevant activity and expected task duration before diagnosing a problem. If status is unclear, inspect the current checkpoint or relevant session evidence. A stale signal is a reason to investigate, not a reason to terminate or restart.</p>
+<markdown-accessiblity-table><div class="table-scroll"><table role="table">
+<thead>
+<tr>
+<th>Observed state</th>
+<th>Next action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Working</td>
+<td>No intervention. Check again at the agreed interval or event.</td>
+</tr>
+<tr>
+<td>Waiting for an expected external response</td>
+<td>Leave it alone while within the agreed ceiling; investigate expiry.</td>
+</tr>
+<tr>
+<td>Waiting for input</td>
+<td>Read the actual question; distinguish procedural clarification from a required owner decision.</td>
+</tr>
+<tr>
+<td>Blocked or stalled</td>
+<td>Identify the cause and recoverability; correct within agreed scope or escalate.</td>
+</tr>
+<tr>
+<td>Ready for review</td>
+<td>Inspect actual outputs and verification evidence; do not assume success.</td>
+</tr>
+<tr>
+<td>Unknown, denied or unreachable</td>
+<td>Record the limitation; do not claim observation or completion. Escalate when supervision is materially impaired.</td>
+</tr>
+</tbody>
+</table></div></markdown-accessiblity-table>
+<p>If a supervisor cannot observe or act, distinguish unavailable capability, temporary failure, explicit permission denial and unresolved identity. Use an authorised alternative only when it is independently permitted for that operation; never circumvent a denied action. Do not make security changes to obtain seamless supervision. If intervention requires new consent, request it with the specific action, target and reason.</p>
+<h2 id="3-routine-intervention-and-recovery">3. Routine intervention and recovery</h2>
+<p>In delegated mode, resolve routine questions using the approved brief, recorded decisions and verified evidence. Clarify instructions, direct a bounded correction or resume the same idle worker only when its identity and state are verified and that action is within the agreement. Preserve the worker's reasoning independence. Do not repeat a failed attempt without new evidence, extend the budget, silently change scope, introduce a replacement agent or start parallel work.</p>
+<p>Escalate material ambiguity, conflicting evidence that affects a consequential decision, permission requests, costs beyond the ceiling, destructive changes, external disclosure/publication, unresolved blockers, and decisions reserved to the operator. Ask one useful question, explain why it matters, and offer the smallest safe option. Preserve existing BRAIN.RAID approval gates; supervision consent never substitutes for approval of a new consequential action.</p>
+<p>Maintain one compact checkpoint at meaningful transitions. If interrupted, verify the last approved assignment and current state before resuming. Preserve completed work and avoid duplicate dispatch. Use <a href="ORCHESTRATION.html">ORCHESTRATION.md</a> for delegation and handovers.</p>
+<h2 id="4-verify-hand-over-retire">4. Verify, hand over, retire</h2>
+<p>When a worker reports completion or becomes idle, inspect deliverables, expected criteria, supporting evidence and outstanding questions. A completion message, idle session or exit code is not sufficient. Within BRAIN.RAID use the existing PROVE verification record; otherwise use the agreed equivalent criteria; distinguish PASS, FAIL, BLOCKED and INCONCLUSIVE. Separate research completion, quality acceptance, deployment approval and cleanup. Where independent review is warranted and available, use it; disclose self-review or untested claims. Request a bounded correction if justified and authorised.</p>
+<p>Preserve the necessary brief, report, relevant evidence, checkpoint, recovery instructions and session/history references under the operator's retention policy. Do not retain credentials or unrelated private material. Verify required backups or recoverability before closing a worker. Close only the identified, verified idle completed session or window if authorised and supported; never interrupt unrelated processes. Leave blocked, ambiguous or unverified sessions recoverable and report their state. Closing a terminal does not authorise a deployment, service restart or deletion.</p>
+<p>Deliver a concise outcome: what was accomplished, important findings, verification status, deviations or failures, unresolved decisions, artifact locations, and the recommended next action. Notify only meaningful milestones, material blockers or decisions; a healthy worker need not generate routine alerts. Stop or pause the campaign's monitoring when the agreed objective is reached or the operator requests it. State if cleanup or monitoring retirement could not be verified.</p>
+<h2 id="5-notification-and-optional-implementation">5. Notification and optional implementation</h2>
+<p>Prefer a verified native event or notification route, then supported scheduled checks, then manual retrieval. Do not describe scheduled AI polling as event-driven supervision. Ask the operator which route they want and guide optional email setup using <a href="correspondence/NOTIFICATIONS.html">the notification instructions</a>. The user may decline email without losing core functionality. Do not send mail or enable a service without specific approval; keep credentials outside conversations and worker access. Unattended email is not release-enabled.</p>
+<p>The <a href="correspondence/README.html">optional local helpers</a> implement cooperative handover collection, assessed-result records and notification claims. A process exit or receipt is a request for examination, not a verdict. Trusted supervisor state must be separate from worker outputs; a same-user directory is not a security sandbox. The helpers do not supply a scheduler, independent reviewer, automatic intervention, or exact-origin return.</p>
+<h2 id="6-acceptance-before-unattended-use">6. Acceptance before unattended use</h2>
+<p>Before claiming an environment supports unattended CORRESPONDENCE, agree proportionate tests and record actual outcomes: progressing worker, legitimate remote wait, idle worker awaiting routine input, owner-only decision, failed verification, duplicate dispatch attempt, denied access, interrupted checkpoint, and completed handover/retirement. Test that unauthorised work is not performed and that a stopped campaign remains stopped. Verify the real supported schedule or events, notifications, recovery and permissions. If those mechanisms are unavailable, use manual or assisted supervision and label unattended capability unverified. See <a href="VALIDATION.html">VALIDATION.md</a>.</p>
+<p><strong>Automate the friction, not the faculties.</strong></p></article></main><footer><div class="wrap"><span>BRAIN.RAID · Experimental Edition v0.3.0 · MMXXVI</span><span><a href="https://github.com/StinkWind/BRAIN.RAID/blob/main/LICENSE">MIT documentation & code</a> · Artwork rights reserved</span></div></footer></body></html>
